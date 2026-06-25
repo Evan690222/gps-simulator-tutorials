@@ -1,0 +1,23 @@
+{
+  "tutorials": [
+    {
+      "id": "1",
+      "title": "基本操作教學",
+      "description": "如何啟動 GPS 模擬與設定位置",
+      "video_url": "https://github.com/evan690222/gps-simulator-tutorials/releases/download/v1.0/tutorial_01_basic.mp4"
+    },
+    {
+      "id": "2",
+      "title": "路徑規劃教學",
+      "description": "如何規劃並播放 GPX 路徑",
+      "video_url": "https://github.com/evan690222/gps-simulator-tutorials/releases/download/v1.0/tutorial_02_route.mp4"
+    },
+    {
+      "id": "3",
+      "title": "搖桿控制教學",
+      "description": "如何使用懸浮搖桿進行移動控制",
+      "video_url": "https://github.com/evan690222/gps-simulator-tutorials/releases/download/v1.0/tutorial_03_joystick.mp4"
+    }
+  ]
+}
+
